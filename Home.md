@@ -57,4 +57,9 @@ to the module.
 
 ### Author's note
 If you use IDL for space-physics research, I hope das2dlm is useful for you.
-Feel free to open an issue for any problem you detect, or feature requests.
+Feel free to open an issue for any problems you detect, or feature requests.
+If you feel the discussions section for the repository should be opened, enter
+that request as an issue.
+
+Thanks for using das2dlm.
+
