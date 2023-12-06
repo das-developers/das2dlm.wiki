@@ -19,7 +19,7 @@ the IDL das2 client, all functions and structures have prefix `das2c_`.
 
 The functions in this DLM fall into the following categories.
 
-**Inspect Data Sources**
+**Inspect Servers**
   
   * **[[das2c_srclist]]** - Provide a list of data source paths on a 
     (das2 server)[https://github.com/das-developers/das2py-server].
