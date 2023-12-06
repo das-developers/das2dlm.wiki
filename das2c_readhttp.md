@@ -44,5 +44,5 @@ ds = das2c_datasets(result, 0)
 das2c_dsinfo(ds)
 ```
 
-MODIFICATION HISTORY:
+### MODIFICATION HISTORY
 C. Piker, 2020-03-11 - Initial Version
