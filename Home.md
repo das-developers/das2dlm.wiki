@@ -28,7 +28,7 @@ The functions in this DLM fall into the following categories.
 **Getting Data**
   * **[[das2c_readhttp]]** - Issue an HTTP GET query, and save the results.
 
-**Using Query Results**
+**Using Data**
   * **[[das2c_results]]** - List/Get stored query results
   * **[[das2c_datasets]]** - List/Get datasets in a query result
   * **[[das2c_dsinfo]]** - Provided human-readable summary of a dataset
