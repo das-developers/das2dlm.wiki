@@ -11,7 +11,7 @@ string_ary = das2c_srclist(server_root)
 ### INPUTS
 | Variable | Type | Purpose |
 |----------|------|---------|
-|server_root|string|The top level service point of a das2 server.<p> Typically this includes the protocol, host name, and a path.  For example:<p> `'https://juno.physics.uiowa.edu/das/server'`|
+|server_root|string|The top level service point of a das2 server. Typically this includes the protocol, host name, and a path.  For example:<p> `'https://juno.physics.uiowa.edu/das/server'`|
 
  
 ### OUTPUT
