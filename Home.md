@@ -9,7 +9,7 @@ plasma and magnetospheric physics research.  To retrieve data, an HTTP GET
 request is posted to a das2 server by a client program and a self-describing
 stream of data values covering the requested time range, at the requested time
 resolution, is provided in the response body.  This software, *das2dlm* provides
-new new IDL system routines for sending data requests and reading the responses
+extra IDL system routines for sending data requests and reading the responses
 directly into memory.
 
 Since this DLM wraps the [das2C](https://github.com/das-developers/das2C) and 
@@ -61,5 +61,5 @@ Feel free to open an issue for any problems you detect, or feature requests.
 If you feel the discussions section for the repository should be opened, enter
 that request as an issue.
 
-Thanks for using das2dlm.
+Thanks for using das2dlm :-) .
 
