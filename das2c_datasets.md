@@ -4,7 +4,7 @@ das2c_datasets
 ### PURPOSE
 List stored datasets in a das2 query result
 
-### CALLING SEQUENCE:
+### CALLING SEQUENCE
 ```idl
 Result = das2c_datasets(result)
 Result = das2c_datasets(result, ds_index)
@@ -50,5 +50,5 @@ of each stored result.  Output structures have the following fields.
    shape = ds.shape[8 - ds.rank : -1 ]
    ```
 
-### MODIFICATION HISTORY:
+### MODIFICATION HISTORY
 C. Piker, 2020-03-10 - Initial
