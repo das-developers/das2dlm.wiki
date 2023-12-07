@@ -34,5 +34,5 @@ n_elements(das2c_results())
 das2c_free(1)
 n_elements(das2c_results())
 ```
-### MODIFICATION HISTORY:
+### MODIFICATION HISTORY
 *C. Piker, 2020-03-12 - Initial Version*
