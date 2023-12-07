@@ -12,7 +12,7 @@ Result = das2c_datasets(result, ds_index)
 ### INPUTS
 |Variable|Type|Purpose|
 |--------|----|-------|
-|result|DAS2C_RESULT|A result structure as returned by [[das2c_readhttp]] or [[das2c_results]]|
+|result|DAS2C_RESULT<p>LONG|A result structure as returned by [[das2c_readhttp]] or [[das2c_results]]<p>A Result ID|
 
 ### OPTIONAL INPUTS
 |Variable|Type|Purpose|
@@ -41,7 +41,7 @@ of each stored result.  Output structures have the following fields.
    ```
 2. Get the first dataset struture for result ID 27.
    ```idl
-   result = das2c_queries(27)
+   result = das2c_results(27)
    ds = das2c_datasets(result, 0);
    ```
 3. Trim the shape array down to the actual rank of the dataset.
