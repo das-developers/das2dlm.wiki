@@ -21,8 +21,8 @@ The functions in this DLM fall into the following categories.
 **Inspecting Servers**
   
   * **[[das2c_srclist]]** - Provide a list of data source paths on a 
-    (das2 server)[https://github.com/das-developers/das2py-server].
-  * **[[das2c_srcinfo]]** - Provide call parameter information for a given data source on a server *(Not yet implemented)*
+    [das2 server](https://github.com/das-developers/das2py-server).
+  * **[[das2c_srcinfo]]** - Provide call parameter information for a given data source on a server *(not present in v0.5)*
 
 **Getting Data**
   * **[[das2c_readhttp]]** - Issue an HTTP GET query, and save the results
@@ -38,8 +38,8 @@ The functions in this DLM fall into the following categories.
 
 **Utilities**
   * **[[das2c_free]]** - Free query result memory
-  * **[[das2c_convert]]** - Convert data from one set of units to another, including epoch units *(Not yet implemented)*
-  * **[[das2c_auth]]** - Handle authentication information for protected data sources *(Not yet implemented)*
+  * **[[das2c_convert]]** - Convert data from one set of units to another, including epoch units *(not present in v0.5)*
+  * **[[das2c_auth]]** - Handle authentication information for protected data sources *(not present in v0.5)*
 
 What you won't find in das2dlm are plotting functions.  IDL provides a rich
 plotting infastructure.  It is the purpose of this module to get data to you
