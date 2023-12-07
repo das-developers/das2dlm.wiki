@@ -10,7 +10,7 @@ Result = das2c_results()
 Result = das2c_results(result_id)
 ```
 ### OPTIONAL INPUTS
-| Variable | Type | Purpose |
+| Parameter | Type | Purpose |
 |----------|------|---------|
 | result_id | LONG | Output information on only a single stored query instead of all that are loaded. |
 
@@ -41,6 +41,6 @@ the following fields.
    das2c_queries(23)
    ```
 ### MODIFICATION HISTORY
-C. Piker, 2020-03-11 - Original
+*C. Piker, 2020-03-11 - Original*
 
-C. Piker, 2023-12-02 - Changed to a less confusing name prior to TRACERS usage
+*C. Piker, 2023-12-02 - Renamed das2c_queries to das2c_results prior to TRACERS usage*
