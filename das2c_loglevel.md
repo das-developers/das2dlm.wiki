@@ -2,7 +2,7 @@
 das2c_loglevel
 
 ### PURPOSE
-Get or set the current logging verbosity level
+Get or set the current logging verbosity level of das2dlm and das2C routines.
 
 ### CALLING SEQUENCE:
 ```idl
