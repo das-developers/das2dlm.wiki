@@ -10,12 +10,12 @@ resulting data stream and stores the values and metadata.
 Result = das2c_readhttp(Url, Agent)
 ```
 ### INPUTS
-| Variable | Type | Purpose |
+| Parameter | Type | Purpose |
 |----------|------|---------|
 | Url | string |  A string containing a full HTTP GET Url.  This looks like like it would in your web browser's address bar.  In fact you can test the Url just by pasting it into a browser window. |
 
 ### OPTIONAL INPUTS
-| Variable | Type | Purpose |
+| Parameter | Type | Purpose |
 |----------|------|---------|
 | Agent| string |  Set your preferred user-agent string.  User-agent string are typically saved in web-logs.  If parameter is not specified, then 'das2dlm/VERSION' is sent as the user agent. |
 
@@ -45,4 +45,4 @@ das2c_dsinfo(ds)
 ```
 
 ### MODIFICATION HISTORY
-C. Piker, 2020-03-11 - Initial Version
+*C. Piker, 2020-03-11 - Initial Version*
