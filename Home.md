@@ -45,23 +45,22 @@ The functions in this DLM fall into the following categories.
     *(not present in v0.5)*
 
 What you won't find in das2dlm are plotting functions.  IDL provides a rich
-plotting infastructure.  It is the purpose of this module to get data to you
-so that you can plot it however you like, though a couple full plot examples
-are included to demonstrate how the API function work in the context of plot
-generation.
+plotting infrastructure.  It is the purpose of this module to get data to you
+so that you can plot it however you like.  That said, a module is best illustrated
+in context, so a couple of full plotting examples are included.
 
   * **[ex01_juno_waves_survey.pro](https://github.com/das-developers/das2dlm/blob/master/examples/ex01_juno_waves_survey.pro)** - Plotting Juno/Waves Survey data
   * **[ex02_cassini_fce_ephem.pro](https://github.com/das-developers/das2dlm/blob/master/examples/ex02_cassini_fce_ephem.pro)** - Plotting Cassini/MAG E. Cyclotron 
 with location
 
-Also, the [Usage](https://github.com/das-developers/das2dlm/blob/master/README.md#Usage) section the repository ReadMe.md provides a tutorial introduction
-to the module.
+For a narrative tutorial, see the [Usage](https://github.com/das-developers/das2dlm/blob/master/README.md#Usage)
+section in README.md.
 
 **Author's note**
-If you use IDL for space-physics research, I hope das2dlm is useful for you.
-Feel free to open an issue for any problems you detect, or feature requests.
-If you feel the discussions section for the repository should be opened, enter
-that request as an issue.
+If you happen to use IDL for space-physics research, I hope das2dlm is useful
+for you.  Feel free to open an issue for any problems you detect, or feature
+requests.  If you feel the discussions section for the repository should be
+opened, enter that request as an issue.
 
 Thanks for using das2dlm :-) .
 
