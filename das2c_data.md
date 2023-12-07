@@ -4,7 +4,7 @@ das2c_data
 ### PURPOSE
 Get data arrays from das2 variables
 
-### CALLING SEQUENCE:
+### CALLING SEQUENCE
 ```idl
 array = das2c_data(var)
 array = das2c_data(var, slice)
