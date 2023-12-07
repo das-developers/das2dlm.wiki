@@ -59,5 +59,6 @@ the given dataset, `!NULL` is returned.
    ```
 
 ### MODIFICATION HISTORY
-C. Piker, 2020-03-12 - First version
-C. Piker, 2023-12-03 - Var name switch query -> result
+*C. Piker, 2020-03-12 - First version*
+
+*C. Piker, 2023-12-03 - Var name switch query -> result*
