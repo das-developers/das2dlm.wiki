@@ -38,7 +38,7 @@ The functions in this DLM fall into the following categories.
   * **[[das2c_data]]** - Get data arrays and slices of data arrays from variables
 
 **Utilities**
-  * **[[das2c_loglevel]]** - Set the verbosity processing messages from das2dlm & das2C
+  * **[[das2c_loglevel]]** - Set the verbosity of messages from das2dlm & das2C
   * **[[das2c_free]]** - Free query result memory
   * **[[das2c_convert]]** - Convert data from one set of units to another, including epoch units
     *(not present in v0.5)*
