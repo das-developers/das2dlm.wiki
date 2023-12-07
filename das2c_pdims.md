@@ -28,7 +28,7 @@ names as plotting hints.
 
 ### OUTPUT
 This function returns an array of DAS2C_PDIM structures providing an
-overview of each variable group in the datasets.  One variable group
+overview of each variable group in the dataset.  One variable group
 typically corresponds to one physical dimension, hence the name "pdim". 
 DAS2C_PDIM structures have the following fields.
 
