@@ -42,7 +42,7 @@ DAS2C_PDIM structures have the following fields.
 |N_PROPS|Long |The number of metadata properties for this dimension|
 |N_VALS |Long64|The total number of stored values in the variables for this dimension.|
 
-If a particular variable groups is requested by name and it doesn't exist in
+If a particular variable group is requested by name and it doesn't exist in
 the given dataset, `!NULL` is returned.
 
 ### EXAMPLES
