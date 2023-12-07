@@ -18,7 +18,7 @@ pdim = das2c_pdims(dataset, pdim_name)
 ### OPTIONAL INPUTS
 |Parameter|Type|Purpose|
 |---------|----|-------|
-|pdim_name|String|The variable group (aka physical dimension's) name, This input is only required if information concerting a single physical dimension is desired.|
+|pdim_name|String|The variable group (aka physical dimension's) name. This input is only required if information concerting a single physical dimension is desired.|
 
 Dimension names are somewhat standardized.  For example time tags
 are usually in dimension 'time' and energy bin centers are
