@@ -9,7 +9,7 @@ List das2 data stream sources on a given server
 string_ary = das2c_srclist(server_root)
 ```
 ### INPUTS
-| Variable | Type | Purpose |
+| Parameter | Type | Purpose |
 |----------|------|---------|
 |server_root|string|The top level service point of a das2 server. Typically this includes the protocol, host name, and a path.  For example:<p> `'https://juno.physics.uiowa.edu/das/server'`|
 
@@ -30,4 +30,4 @@ foreach src, src_ary  print, "   ", src
 ```
  
 ### MODIFICATION HISTORY
-C. Piker, 2023-12-03 - Initial
+*C. Piker, 2023-12-03 - Initial Version*
