@@ -54,7 +54,7 @@ with location
 Also, the [Usage](https://github.com/das-developers/das2dlm/blob/master/README.md#Usage) section the repository ReadMe.md provides a tutorial introduction
 to the module.
 
-### Author's note
+**Author's note**
 If you use IDL for space-physics research, I hope das2dlm is useful for you.
 Feel free to open an issue for any problems you detect, or feature requests.
 If you feel the discussions section for the repository should be opened, enter
