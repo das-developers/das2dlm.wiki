@@ -12,9 +12,9 @@ resolution, is provided in the response body.  This software, *das2dlm* provides
 extra IDL system routines for sending data requests and reading the responses
 directly into memory.
 
-Since this DLM wraps the [das2C](https://github.com/das-developers/das2C) and 
-to present function names that are distinct from [das2pro](), 
-the IDL das2 client, all functions and structures have prefix `das2c_`.
+Since this DLM wraps the [das2C](https://github.com/das-developers/das2C), and 
+to present function names that are distinct from [das2pro](https://github.com/das-developers/das2pro), 
+all functions and structures have prefix `das2c_`.
 
 
 The functions in this DLM fall into the following categories.
