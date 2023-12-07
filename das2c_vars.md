@@ -1,7 +1,7 @@
 ### FUNCTION
 das2c_vars
 
-### PURPOSE:
+### PURPOSE
 List the variables present in a physical dimension, in a das2 dataset.
 
 ### CALLING SEQUENCE
