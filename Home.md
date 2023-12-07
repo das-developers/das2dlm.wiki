@@ -1,4 +1,4 @@
-# API Reference for Das2DLM - An IDL Downloadable Module
+**API Reference for Das2DLM - An IDL Downloadable Module**
 
 *version 0.5, compiled with das2c [post v2.3.0](https://github.com/das-developers/das2C/tree/dd2492ae59713eed446e5b0c37a10478ff9dd6b9)*
 ***
