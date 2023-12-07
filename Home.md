@@ -1,6 +1,6 @@
 **API Reference for Das2DLM - An IDL Downloadable Module**
 
-*version 0.5, compiled with das2c [post v2.3.0](https://github.com/das-developers/das2C/tree/51bb8b11b78bbf7eb58f1a9b186c634a0d2f2327)*
+*version 0.5, compiled with das2c [51bb8b1, post v2.3.0](https://github.com/das-developers/das2C/tree/51bb8b11b78bbf7eb58f1a9b186c634a0d2f2327)*
 ***
 
 [Das2](https://das2.org) servers typically provide data relevant to space
