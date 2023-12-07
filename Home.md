@@ -23,7 +23,7 @@ The functions in this DLM fall into the following categories.
   
   * **[[das2c_srclist]]** - Provide a list of data source paths on a 
     (das2 server)[https://github.com/das-developers/das2py-server].
-  * **[[das2c_srcinfo]]** - Provide call parameter information for a das2 server
+  * **[[das2c_srcinfo]]** - Provide call parameter information for a given data source on a server
 
 **Getting Data**
   * **[[das2c_readhttp]]** - Issue an HTTP GET query, and save the results
