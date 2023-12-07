@@ -10,12 +10,12 @@ Result = das2c_datasets(result)
 Result = das2c_datasets(result, ds_index)
 ```
 ### INPUTS
-|Variable|Type|Purpose|
+|Parameter|Type|Purpose|
 |--------|----|-------|
 |result|DAS2C_RESULT<p>LONG|A result structure as returned by [[das2c_readhttp]] or [[das2c_results]]<p>A Result ID|
 
 ### OPTIONAL INPUTS
-|Variable|Type|Purpose|
+|Parameter|Type|Purpose|
 |--------|----|-------|
 |ds_index|Long|The dataset index. Only required if information about a single dataset is desired. Most query results only contain a single dataset at index 0. However, some common ones such as the Juno Waves Survey data source return more that one. |
 
@@ -51,4 +51,4 @@ of each stored result.  Output structures have the following fields.
    ```
 
 ### MODIFICATION HISTORY
-C. Piker, 2020-03-10 - Initial
+*C. Piker, 2020-03-10 - Initial*
