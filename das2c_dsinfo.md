@@ -10,7 +10,7 @@ info_string = das2c_dsinfo(dataset)
 ```
 
 ### INPUTS
-|Variable|Type|Purpose|
+|Parameter|Type|Purpose|
 |--------|----|-------|
 |dataset |DAS2C_DSET<p>|A dataset structure, as returned by das2c_datasets|
 
@@ -59,4 +59,4 @@ Dataset: 'electric_10' from group 'electric' | i:0..4483, j:0..152
 ```
 
 ### MODIFICATION HISTORY
-C. Piker, 2020-03-10 - Initial Version
+*C. Piker, 2020-03-10 - Initial Version*
