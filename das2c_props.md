@@ -11,12 +11,12 @@ property = das2c_props(struct, key)
 ```
 
 ### INPUTS
-|Variable|Type|Purpose|
+|Parameter|Type|Purpose|
 |--------|----|-------|
 |struct  |DAS2C_DSET<p>DAS2C_PDIM|Properties can be attached to datasets as a whole or to variable groups.  The structure type is inspected to determine which properties are desired|
 
 #### OPTIONAL INPUTS
-|Variable|Type|Purpose|
+|Parameter|Type|Purpose|
 |--------|----|-------|
 |key     |String| All properties have a name.  Get a specific property instead of a array of all properties for the structure |
 
@@ -48,4 +48,4 @@ then !NULL is returned when the the full property list is requested.
    ```
 
 ### MODIFICATION HISTORY
-C. Piker, 2020-03-13 - Initial Version
+*C. Piker, 2020-03-13 - Initial Version*
