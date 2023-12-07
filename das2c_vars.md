@@ -42,7 +42,7 @@ dimension, `!NULL` is returned.
 #### OUTPUT NOTES
 1. **BYTE(N)** - Type 'BYTE(N)' indicates fixed length byte arrays, here N will
    actually be an integer greater than 1.  These contain binary data and 
-   unless some out-of-band knowledge is available, there's not specific 
+   unless some out-of-band knowledge is available, there's no specific 
    interpretation of the bytes.
 
 2. **DAS2C_TIME** - Type 'DAS2C_TIME' means that the return value from a [[das2c_data]] 
