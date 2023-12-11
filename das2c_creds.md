@@ -31,6 +31,7 @@ fields.
 |PARAM|String|A parameter that must be present in the request before this credential would be sent, may be empty.|
 |VALUE|String|The value of PARAM that must be present before this credential is sent, may be empty.|
 |HASH |String|The HTTP basic authentication hash that would be sent to the server.  This is not the password, but is trivially related to it.|
+|VALID|Long|Defaults to 1. Set to 0 if this credential has failed to allow access to an expected resource during the current IDL session.|
 
 ### EXAMPLES
 1. List all your credentials that are used for U. Iowa Physics Department servers:
