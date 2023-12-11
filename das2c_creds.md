@@ -1,5 +1,5 @@
 ### FUNCTION
-das2_cred
+das2_creds
 
 ### PURPOSE
 List credentials sent to servers under matching conditions
