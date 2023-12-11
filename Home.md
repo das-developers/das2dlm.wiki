@@ -42,8 +42,10 @@ The functions in this DLM fall into the following categories.
   * **[[das2c_free]]** - Free query result memory
   * **[[das2c_convert]]** - Convert data from one set of units to another, including epoch units
     *(not present in v0.5)*
-  * **[[das2c_auth]]** - Handle authentication information for protected data sources
-    *(not present in v0.5)*
+  * **[[das2c_cred]]** - List matching resource credentials
+  * **[[das2c_credset]]** - Set credentials for a resource
+  * **[[das2c_credsave]]** - Save credentials to a file *(Warning: not encrypted in v0.5)*
+  * **[[das2c_credload]]** - Load credentials from a file *(Warning: not encrypted in v0.5)*
 
 What you won't find in das2dlm are plotting functions.  IDL provides a rich
 plotting infrastructure.  It is the purpose of this module to get data to you
