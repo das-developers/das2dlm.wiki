@@ -12,7 +12,7 @@ struct_ary = das2c_cred(url, realm)
 struct_ary = das2c_cred(url, realm, param, value)
 ```
 
-### INPUTS
+### OPTIONAL INPUTS
 |Parameter|Type|Purpose|
 |---------|----|-------|
 |url      |String| Provides a URL, or portion of a URL without fragments or query parameters|
