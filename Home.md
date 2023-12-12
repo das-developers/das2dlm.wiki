@@ -44,8 +44,8 @@ The functions in this DLM fall into the following categories.
     *(not present in v0.5)*
   * **[[das2c_creds]]** - List resource credentials and URL match conditions
   * **[[das2c_credset]]** - Set credentials for a given URL match condition
-  * **[[das2c_credsave]]** - Save credentials to a file *(Warning: not encrypted in v0.5)*
-  * **[[das2c_credload]]** - Load credentials from a file *(Warning: not encrypted in v0.5)*
+  * **[[das2c_credsave]]** - Save credentials to a file *(Warning: Local file not encrypted in v0.5)*
+  * **[[das2c_credload]]** - Load credentials from a file *(Warning: Local file not encrypted in v0.5)*
 
 What you won't find in das2dlm are plotting functions.  IDL provides a rich
 plotting infrastructure.  It is the purpose of this module to get data to you
@@ -59,11 +59,8 @@ with location
 For a narrative tutorial, see the [Usage](https://github.com/das-developers/das2dlm/blob/master/README.md#Usage)
 section in README.md.
 
-**Author's note**
-If you happen to use IDL for space-physics research, I hope das2dlm is useful
-for you.  Feel free to open an issue for any problems you detect, or feature
-requests.  If you feel the discussions section for the repository should be
-opened, enter that request as an issue.
-
-Thanks for using das2dlm :-) .
+**Author's note:** *If you happen to use IDL for space-physics research, I hope
+das2dlm is useful for you.  Feel free to open an issue for any problems you detect,
+or feature requests.  If you feel the discussions section for the repository
+should be opened, enter that request as an issue. Thanks for using das2dlm* :-)
 
