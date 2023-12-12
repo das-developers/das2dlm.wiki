@@ -7,8 +7,8 @@ Set HTTP Basic Authentication credentials for a specific resources on a server
 ### CALLING SEQUENCE
 ```idl
 num_creds = das2c_credset(url, realm)
-num_creds = das2c_credset(url, realm, dataset)
-num_creds = das2c_credset(url, realm, dataset, user, password)
+num_creds = das2c_credset(url, realm, param, value)
+num_creds = das2c_credset(url, realm, param, value, user, password)
 ```
 
 ### INPUT
@@ -20,7 +20,8 @@ num_creds = das2c_credset(url, realm, dataset, user, password)
 ### OPTIONAL INPUTS
 |Parameter|Type|Purpose|
 |---------|----|-------|
-|dataset  |String| Applies to das2.2, the value of the 'dataset=' query parameter for which this authentication token will apply.  May use `!NULL` to skip this. |
+|param|   |String| Associate this credential with the presence of a specific HTTP GET query parameter. Use `!NULL` to skip. |
+|value    |String| Associate this credential with a specific value of 'param' above. Use `!NULL` to skip. |
 |user     |String| Instead of prompting at the terminal (or cmd.exe), provide a username directly.  Required in IDLDE.  See SIDE EFFECTS below.|
 |password |String| Instead of prompting at the terminal (or cmd.exe), provide a clear-text password directly.  Required in IDLDE. See SIDE  EFFECTS below.|
 
@@ -52,16 +53,16 @@ Thus, it's best to call this function from a command line IDL session
    das2c_credsave()   ; Save currently loaded credentials
    '''  
 
-2. Set the credentials for a das2 resource at the IDLDE command line:
+2. Set the credentials for a das v2.2 resource at the IDLDE command line:
    ```idl
    sURL = 'https://planet.physics.uiowa.edu/das/server/'
    sRealm = 'Realm of Makebelieve'
    sDataset = 'DE/de-1/pwi_lowrate'
    sUser = 'drjfever'
    sPass = 'really~4disco'
-   nCreds = das2c_credsave(sUrl, sRealm, sDataset, sUser, sPass)
+   nCreds = das2c_credsave(sUrl, sRealm, 'dataset', sDataset, sUser, sPass)
    ```
 
 ### MODIFICATION HISTORY
 
-*C. Piker, 2023-12-11 - Initial Version*
+*C. Piker, 2023-12-12 - Initial Version*
