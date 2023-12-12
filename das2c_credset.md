@@ -20,7 +20,7 @@ num_creds = das2c_credset(url, realm, param, value, user, password)
 ### OPTIONAL INPUTS
 |Parameter|Type|Purpose|
 |---------|----|-------|
-|param|   |String| Associate this credential with the presence of a specific HTTP GET query parameter. Use `!NULL` to skip. |
+|param    |String| Associate this credential with the presence of a specific HTTP GET query parameter. Use `!NULL` to skip. |
 |value    |String| Associate this credential with a specific value of 'param' above. Use `!NULL` to skip. |
 |user     |String| Instead of prompting at the terminal (or cmd.exe), provide a username directly.  Required in IDLDE.  See SIDE EFFECTS below.|
 |password |String| Instead of prompting at the terminal (or cmd.exe), provide a clear-text password directly.  Required in IDLDE. See SIDE  EFFECTS below.|
