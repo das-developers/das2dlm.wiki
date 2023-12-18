@@ -12,7 +12,7 @@ Result = das2c_readhttp(Url, Agent)
 ### INPUTS
 | Parameter | Type | Purpose |
 |----------|------|---------|
-| Url | string |  A string containing a full HTTP GET Url.  This looks like like it would in your web browser's address bar.  In fact you can test the Url just by pasting it into a browser window. |
+| Url | string |  A string containing a full HTTP GET URL.  This looks like like it would in your web browser's address bar.  In fact you can test the URL just by pasting it into a browser window. |
 
 ### OPTIONAL INPUTS
 | Parameter | Type | Purpose |
